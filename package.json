@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@types/formidable": "^3.4.5",
+    "formidable": "^3.5.4",
+    "react-dropzone": "^14.3.8",
+    "zod": "^4.1.11"
+  }
+}
